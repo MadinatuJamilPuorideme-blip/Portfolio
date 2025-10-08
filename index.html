@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madinatu Jamil Puorideme | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome icon-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <nav>
+      <h2>My Portfolio</h2>
+      <div class="menu">
+        <i class="fas fa-bars menu-toggle"></i>
+      </div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- ===== HOME ===== -->
+    <section id="home">
+      <h1>Hi, I'm Madinatu Jamil Puorideme, CEO of NOOR.</h1>
+      <p>Java and Web Developer | Freelance Software Engineer.</p>
+      <p>
+        I build user-friendly web applications and websites that help businesses
+        streamline operations and improve productivity.
+      </p>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>I'm a Software Engineering Diploma graduate specializing in:</p>
+
+      <div class="skills-container">
+        <div class="skill">
+          <div class="skill-name">Java <span>90%</span></div>
+          <div class="progress-bar">
+            <div class="progress" data-progress="90"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">HTML/CSS <span>85%</span></div>
+          <div class="progress-bar">
+            <div class="progress" data-progress="85"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">JavaScript <span>75%</span></div>
+          <div class="progress-bar">
+            <div class="progress" data-progress="75"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">SQL/Database <span>80%</span></div>
+          <div class="progress-bar">
+            <div class="progress" data-progress="80"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-name">UI/UX <span>70%</span></div>
+          <div class="progress-bar">
+            <div class="progress" data-progress="70"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Employee Management System (EMS)</h3>
+          <img
+            src="images/Screenshot 2025-09-27 200656.png"
+            alt="EMS Screenshot"
+          />
+          <p>
+            A Java-based EMS app interface for Avantive Corporation to manage
+            employees, departments, payroll, and roles efficiently.
+          </p>
+          <p><strong>Technologies:</strong> Java, Swing</p>
+          <a href="https://github.com/username/ems" target="_blank"
+            >View on GitHub</a
+          >
+        </div>
+
+        <div class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <img
+            src="images/Screenshot 2025-09-27 201006.png"
+            alt="Portfolio Screenshot"
+          />
+          <p>
+            My personal website showcasing my projects, skills, and contact
+            information.
+          </p>
+          <p><strong>Technologies:</strong> HTML5, CSS</p>
+          <a href="https://github.com/username/portfolio" target="_blank"
+            >View on GitHub</a
+          >
+        </div>
+
+        <div class="project-card">
+          <h3>Calculator App</h3>
+          <img
+            src="images/Screenshot 2025-09-27 195632.png"
+            alt="Calculator App Screenshot"
+          />
+          <p>
+            Simple calculator with addition, subtraction, multiplication, and
+            division functions.
+          </p>
+          <p><strong>Technologies:</strong> Java, Swing</p>
+          <a href="https://github.com/username/calculator" target="_blank"
+            >View on GitHub</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>
+        &copy; 2025 Madinatu Jamil Puorideme | NOOR Tech | All Rights Reserved
+      </p>
+    </footer>
+
+    <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
+    <a
+      href="https://wa.me/233256895276"
+      class="whatsapp-float"
+      target="_blank"
+      title="Chat with me on WhatsApp"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== SCRIPT ===== -->
+    <script>
+      // Mobile menu toggle
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector("nav ul");
+      toggle.addEventListener("click", () => {
+        navLinks.classList.toggle("show");
+      });
+
+      // Animate progress bars on scroll
+      const progressBars = document.querySelectorAll(".progress");
+      window.addEventListener("scroll", () => {
+        const trigger = window.innerHeight / 1.2;
+        progressBars.forEach((bar) => {
+          const top = bar.getBoundingClientRect().top;
+          if (top < trigger) {
+            bar.style.width = bar.dataset.progress + "%";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
